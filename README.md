@@ -42,3 +42,7 @@ claude mcp add --transport http nextrole https://nextrole.site/api/mcp
 Built by [Hyperdrift](https://hyperdrift.io). NextRole is a job-search companion — it turns your real CV into a role-specific application and helps you move your search forward.
 
 For product owners: [see this integration and Orchestra’s offering](https://ai.hyperdrift.io/work#work-nextrole) for making an existing product usable through agents. NextRole remains the career product; Orchestra handles implementation enquiries.
+
+## Publishing the registry entry
+
+The registry entry is published by hand from the `server.json` in [hyperdrift-io/hyper-cv](https://github.com/hyperdrift-io/hyper-cv), which holds the live version; the copy here is older. The steps are in that repository's `docs/mcp-listing.md`.
