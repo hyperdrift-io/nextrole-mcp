@@ -45,4 +45,4 @@ For product owners: [see this integration and Orchestra’s offering](https://ai
 
 ## Publishing the registry entry
 
-The registry entry is published by hand from the `server.json` in [hyperdrift-io/hyper-cv](https://github.com/hyperdrift-io/hyper-cv), which holds the live version; the copy here is older. The steps are in that repository's `docs/mcp-listing.md`.
+The registry entry is published by hand from the `server.json` in NextRole's application repository, hyperdrift-io/hyper-cv, which is private. Maintainers follow its [`docs/mcp-listing.md`](https://github.com/hyperdrift-io/hyper-cv/blob/main/docs/mcp-listing.md).
